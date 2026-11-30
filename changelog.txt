@@ -1,9 +1,11 @@
-### **November 2026 Update – Version 1.35.1**
+### **December 2026 Update – Version 1.36**
 
 New Features
-• Quick Print (Now with major updates):
-– Razorpay online payment added
-– Direct UPI payment added
-– Both online and offline payment options supported
-– Duplex printer support added
+•E-Shram Auto Crop
+•Farmer ID – 30 New Designs
+•QuickPrint – Bulk Pricing & Duplex Printer Support
+•Aadhaar Front & Back Font Size Customization
+•Direct Copy – Front + Back Images
+•Kerala & Andhra Pradesh RC Support
+•Advanced Auto ID Detection
 
